@@ -1,0 +1,2 @@
+C:\msys64\mingw64\bin\ar.exe qc libprime_lib.a CMakeFiles/prime_lib.dir/prime.cpp.obj
+C:\msys64\mingw64\bin\ranlib.exe libprime_lib.a

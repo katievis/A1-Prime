@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/katie/A1-Prime/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\prime_lib.dir\\prime.cpp.obj -c C:\\Users\\katie\\A1-Prime\\prime.cpp",
+  "file": "C:/Users/katie/A1-Prime/prime.cpp",
+  "output": "CMakeFiles/prime_lib.dir/prime.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A1-Prime/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\prime_main.dir\\main.cpp.obj -c C:\\Users\\katie\\A1-Prime\\main.cpp",
+  "file": "C:/Users/katie/A1-Prime/main.cpp",
+  "output": "CMakeFiles/prime_main.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/katie/A1-Prime/build",
+  "command": "C:\\msys64\\mingw64\\bin\\g++.exe   -g -std=gnu++17 -o CMakeFiles\\prime_tests.dir\\test.cpp.obj -c C:\\Users\\katie\\A1-Prime\\test.cpp",
+  "file": "C:/Users/katie/A1-Prime/test.cpp",
+  "output": "CMakeFiles/prime_tests.dir/test.cpp.obj"
+}
+]
